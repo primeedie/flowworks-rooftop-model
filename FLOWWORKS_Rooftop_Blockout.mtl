@@ -1,0 +1,4989 @@
+newmtl material_0
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_1
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_2
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_3
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_4
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_5
+Kd 0.82 0.85 0.89
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_6
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_7
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_8
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_9
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_10
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_11
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_12
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_13
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_14
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_15
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_16
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_17
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_18
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_19
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_20
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_21
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_22
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_23
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_24
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_25
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_26
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_27
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_28
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_29
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_30
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_31
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_32
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_33
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_34
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_35
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_36
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_37
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_38
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_39
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_40
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_41
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_42
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_43
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_44
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_45
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_46
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_47
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_48
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_49
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_50
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_51
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_52
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_53
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_54
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_55
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_56
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_57
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_58
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_59
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_60
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_61
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_62
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_63
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_64
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_65
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_66
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_67
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_68
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_69
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_70
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_71
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_72
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_73
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_74
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_75
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_76
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_77
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_78
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_79
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_80
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_81
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_82
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_83
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_84
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_85
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_86
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_87
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_88
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_89
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_90
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_91
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_92
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_93
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_94
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_95
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_96
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_97
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_98
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_99
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_100
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_101
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_102
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_103
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_104
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_105
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_106
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_107
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_108
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_109
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_110
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_111
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_112
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_113
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_114
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_115
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_116
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_117
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_118
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_119
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_120
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_121
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_122
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_123
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_124
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_125
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_126
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_127
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_128
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_129
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_130
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_131
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_132
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_133
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_134
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_135
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_136
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_137
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_138
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_139
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_140
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_141
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_142
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_143
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_144
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_145
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_146
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_147
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_148
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_149
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_150
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_151
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_152
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_153
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_154
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_155
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_156
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_157
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_158
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_159
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_160
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_161
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_162
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_163
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_164
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_165
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_166
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_167
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_168
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_169
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_170
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_171
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_172
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_173
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_174
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_175
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_176
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_177
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_178
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_179
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_180
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_181
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_182
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_183
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_184
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_185
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_186
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_187
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_188
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_189
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_190
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_191
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_192
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_193
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_194
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_195
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_196
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_197
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_198
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_199
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_200
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_201
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_202
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_203
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_204
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_205
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_206
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_207
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_208
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_209
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_210
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_211
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_212
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_213
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_214
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_215
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_216
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_217
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_218
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_219
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_220
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_221
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_222
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_223
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_224
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_225
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_226
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_227
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_228
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_229
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_230
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_231
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_232
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_233
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_234
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_235
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_236
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_237
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_238
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_239
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_240
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_241
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_242
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_243
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_244
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_245
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_246
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_247
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_248
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_249
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_250
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_251
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_252
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_253
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_254
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_255
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_256
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_257
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_258
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_259
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_260
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_261
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_262
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_263
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_264
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_265
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_266
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_267
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_268
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_269
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_270
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_271
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_272
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_273
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_274
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_275
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_276
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_277
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_278
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_279
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_280
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_281
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_282
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_283
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_284
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_285
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_286
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_287
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_288
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_289
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_290
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_291
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_292
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_293
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_294
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_295
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_296
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_297
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_298
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_299
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_300
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_301
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_302
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_303
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_304
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_305
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_306
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_307
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_308
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_309
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_310
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_311
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_312
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_313
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_314
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_315
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_316
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_317
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_318
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_319
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_320
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_321
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_322
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_323
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_324
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_325
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_326
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_327
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_328
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_329
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_330
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_331
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_332
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_333
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_334
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_335
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_336
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_337
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_338
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_339
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_340
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_341
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_342
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_343
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_344
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_345
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_346
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_347
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_348
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_349
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_350
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_351
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_352
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_353
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_354
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_355
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_356
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_357
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_358
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_359
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_360
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_361
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_362
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_363
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_364
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_365
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_366
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_367
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_368
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_369
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_370
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_371
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_372
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_373
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_374
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_375
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_376
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_377
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_378
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_379
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_380
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_381
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_382
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_383
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_384
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_385
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_386
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_387
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_388
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_389
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_390
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_391
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_392
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_393
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_394
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_395
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_396
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_397
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_398
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_399
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_400
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_401
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_402
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_403
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_404
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_405
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_406
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_407
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_408
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_409
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_410
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_411
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_412
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_413
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_414
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_415
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_416
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_417
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_418
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_419
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_420
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_421
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_422
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_423
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_424
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_425
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_426
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_427
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_428
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_429
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_430
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_431
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_432
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_433
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_434
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_435
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_436
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_437
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_438
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_439
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_440
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_441
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_442
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_443
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_444
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_445
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_446
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_447
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_448
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_449
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_450
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_451
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_452
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_453
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_454
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_455
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_456
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_457
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_458
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_459
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_460
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_461
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_462
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_463
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_464
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_465
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_466
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_467
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_468
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_469
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_470
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_471
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_472
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_473
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_474
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_475
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_476
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_477
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_478
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_479
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_480
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_481
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_482
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_483
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_484
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_485
+Kd 0.24 0.4 0.65
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_486
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_487
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_488
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_489
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_490
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_491
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_492
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_493
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_494
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_495
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_496
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_497
+Kd 0.86 0.44 0.36
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_498
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_499
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_500
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_501
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_502
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_503
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_504
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_505
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_506
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_507
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_508
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_509
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_510
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_511
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_512
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_513
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_514
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_515
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_516
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_517
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_518
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_519
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_520
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_521
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_522
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_523
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_524
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_525
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_526
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_527
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_528
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_529
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_530
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_531
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_532
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_533
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_534
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_535
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_536
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_537
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_538
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_539
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_540
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_541
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_542
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_543
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_544
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_545
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_546
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_547
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_548
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_549
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_550
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_551
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_552
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_553
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_554
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_555
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_556
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_557
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_558
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_559
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_560
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_561
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_562
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_563
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_564
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_565
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_566
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_567
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_568
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_569
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_570
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_571
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_572
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_573
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_574
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_575
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_576
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_577
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_578
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_579
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_580
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_581
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_582
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_583
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_584
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_585
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_586
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_587
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_588
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_589
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_590
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_591
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_592
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_593
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_594
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_595
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_596
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_597
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_598
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_599
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_600
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_601
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_602
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_603
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_604
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_605
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_606
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_607
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_608
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_609
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_610
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_611
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_612
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_613
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_614
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_615
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_616
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_617
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_618
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_619
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_620
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_621
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_622
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_623
+Kd 0.56 0.69 0.78
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_624
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_625
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_626
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_627
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_628
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_629
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_630
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_631
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_632
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_633
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_634
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_635
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_636
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_637
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_638
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_639
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_640
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_641
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_642
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_643
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_644
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_645
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_646
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_647
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_648
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_649
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_650
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_651
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_652
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_653
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_654
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_655
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_656
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_657
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_658
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_659
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_660
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_661
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_662
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_663
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_664
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_665
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_666
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_667
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_668
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_669
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_670
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_671
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_672
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_673
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_674
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_675
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_676
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_677
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_678
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_679
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_680
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_681
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_682
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_683
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_684
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_685
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_686
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_687
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_688
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_689
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_690
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_691
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_692
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_693
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_694
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_695
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_696
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_697
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_698
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_699
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_700
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_701
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_702
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_703
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_704
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_705
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_706
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_707
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_708
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_709
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_710
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_711
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_712
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_713
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_714
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_715
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_716
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_717
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_718
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_719
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_720
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_721
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_722
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_723
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_724
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_725
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_726
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_727
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_728
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_729
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_730
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_731
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_732
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_733
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_734
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_735
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_736
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_737
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_738
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_739
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_740
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_741
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_742
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_743
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_744
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_745
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_746
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_747
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_748
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_749
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_750
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_751
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_752
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_753
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_754
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_755
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_756
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_757
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_758
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_759
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_760
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_761
+Kd 0.68 0.78 0.88
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_762
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_763
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_764
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_765
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_766
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_767
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_768
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_769
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_770
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_771
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_772
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_773
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_774
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_775
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_776
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_777
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_778
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_779
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_780
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_781
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_782
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_783
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_784
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_785
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_786
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_787
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_788
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_789
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_790
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_791
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_792
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_793
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_794
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_795
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_796
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_797
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_798
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_799
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_800
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_801
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_802
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_803
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_804
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_805
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_806
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_807
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_808
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_809
+Kd 0.36 0.43 0.52
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_810
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_811
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_812
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_813
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_814
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_815
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_816
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_817
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_818
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_819
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_820
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_821
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_822
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_823
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_824
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_825
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_826
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_827
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_828
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_829
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_830
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_831
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_832
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_833
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_834
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_835
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_836
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_837
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_838
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_839
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_840
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_841
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_842
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_843
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_844
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_845
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_846
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_847
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_848
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_849
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_850
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_851
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_852
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_853
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_854
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_855
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_856
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_857
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_858
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_859
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_860
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_861
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_862
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_863
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_864
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_865
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_866
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_867
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_868
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_869
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_870
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_871
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_872
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_873
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_874
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_875
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_876
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_877
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_878
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_879
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_880
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_881
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_882
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_883
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_884
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_885
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_886
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_887
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_888
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_889
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_890
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_891
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_892
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_893
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_894
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_895
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_896
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_897
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_898
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_899
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_900
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_901
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_902
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_903
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_904
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_905
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_906
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_907
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_908
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_909
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_910
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_911
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_912
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_913
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_914
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_915
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_916
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_917
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_918
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_919
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_920
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_921
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_922
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_923
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_924
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_925
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_926
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_927
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_928
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_929
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_930
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_931
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_932
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_933
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_934
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_935
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_936
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_937
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_938
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_939
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_940
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_941
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_942
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_943
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_944
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_945
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_946
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_947
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_948
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_949
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_950
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_951
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_952
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_953
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_954
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_955
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_956
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_957
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_958
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_959
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_960
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_961
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_962
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_963
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_964
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_965
+Kd 0.61 0.67 0.74
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_966
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_967
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_968
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_969
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_970
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_971
+Kd 0.94 0.96 0.98
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_972
+Kd 0.76 0.81 0.86
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_973
+Kd 0.66 0.73 0.8
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_974
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_975
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_976
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_977
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_978
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_979
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_980
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_981
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_982
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_983
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_984
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_985
+Kd 0.57 0.64 0.72
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_986
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_987
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_988
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_989
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_990
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_991
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_992
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_993
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_994
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_995
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_996
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
+
+newmtl material_997
+Kd 0.22 0.49 0.82
+Ka 0.2 0.2 0.2
+Ks 0 0 0
